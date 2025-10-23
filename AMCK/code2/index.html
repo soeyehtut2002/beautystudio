@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beauty & Tattoo Studio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">Beauty & Tattoo</div>
+      <ul class="desktop-menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#booking">Book</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <ul class="mobile-menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#booking">Book</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+      <h1>Beauty & Tattoo Studio</h1>
+      <p>Your style. Your confidence. Your story.</p>
+      <a href="#booking" class="btn-primary">Book Now</a>
+    </header>
+
+    <!-- SERVICES -->
+    <section id="services" class="services container">
+      <h2>Our Services</h2>
+      <div class="service-list">
+        <div class="service">
+          <img
+            src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=500&q=80"
+            alt="Haircut"
+          />
+          <h3>Haircut & Styling</h3>
+        </div>
+        <div class="service">
+          <img
+            src="https://plus.unsplash.com/premium_photo-1661726457110-c43a88d74567?auto=format&fit=crop&w=500&q=80"
+            alt="Makeup"
+          />
+          <h3>Makeup & Beauty</h3>
+        </div>
+        <div class="service">
+          <img
+            src="https://images.unsplash.com/photo-1597852075234-fd721ac361d3?auto=format&fit=crop&w=500&q=80"
+            alt="Tattoo"
+          />
+          <h3>Tattoo Design</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGE LIST -->
+    <section id="packages" class="packages container">
+      <h2>Our Packages</h2>
+      <div class="package-list">
+        <div class="package-item">
+          <h3>Basic Haircut</h3>
+          <p>Simple haircut and styling.</p>
+          <div class="price">฿250</div>
+        </div>
+        <div class="package-item">
+          <h3>Beauty Makeover</h3>
+          <p>Full makeup and styling package.</p>
+          <div class="price">฿500</div>
+        </div>
+        <div class="package-item">
+          <h3>Tattoo Art</h3>
+          <p>Custom tattoo design.</p>
+          <div class="price">฿1000+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="booking container">
+      <h2>Book Your Appointment</h2>
+      <form class="booking-form">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <select id="service" required>
+          <option value="">Select a Service</option>
+          <option value="Haircut">Haircut</option>
+          <option value="Makeup">Makeup</option>
+          <option value="Tattoo">Tattoo</option>
+        </select>
+        <input type="date" id="date" required />
+        <input type="time" id="time" required />
+        <textarea
+          id="message"
+          rows="4"
+          placeholder="Additional message..."
+        ></textarea>
+        <button type="submit" id="submitBtn">Send Booking Request</button>
+        <p id="statusMsg"></p>
+      </form>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="about container">
+      <h2>About Us</h2>
+      <p>
+        We are a professional beauty and tattoo studio dedicated to making you
+        look and feel amazing.
+      </p>
+    </section>
+
+    <!-- FOUNDER -->
+    <section id="founder" class="founder container">
+      <h2>Founder</h2>
+      <img src="image/mr fucking'.jpg" alt="Founder" />
+      <h3>Mr.fucking</h3>
+      <p>
+        Passionate about fucking and sucking. Over 10 years of experience in
+        fucking, blowing, and doggy.
+      </p>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="reviews container">
+      <h2>Client Reviews</h2>
+      <div class="review-list">
+        <div class="review-item">
+          <img src="image/reviwer.jpg" alt="Client 1" />
+          <p>"Amazing fucking service and Good Blowjob"</p>
+          <h4>Myat Hein</h4>
+        </div>
+        <div class="review-item">
+          <img src="image/reviewer2.jpg" alt="Client 2" />
+          <p>"Love my new Dick design, highly recommend for fuck."</p>
+          <h4>Mg Henin thu</h4>
+        </div>
+        <div class="review-item">
+          <img src="image/reviewer3.jpg" alt="Client 3" />
+          <p>"Professional and big Ball team!"</p>
+          <h4>Kha Yu</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img
+          src="https://media.istockphoto.com/id/850120538/photo/office-worker-party-man.webp?a=1&b=1&s=612x612&w=0&k=20&c=dArU3clAPd0X345zNpknTNEaegvPPoQwscGKbTnlRiY="
+          alt="Gallery 1"
+        />
+        <img
+          src="https://media.istockphoto.com/id/850120538/photo/office-worker-party-man.webp?a=1&b=1&s=612x612&w=0&k=20&c=dArU3clAPd0X345zNpknTNEaegvPPoQwscGKbTnlRiY="
+          alt="Gallery 2"
+        />
+        <img
+          src="https://media.istockphoto.com/id/850120538/photo/office-worker-party-man.webp?a=1&b=1&s=612x612&w=0&k=20&c=dArU3clAPd0X345zNpknTNEaegvPPoQwscGKbTnlRiY="
+          alt="Gallery 3"
+        />
+        <img
+          src="https://media.istockphoto.com/id/850120538/photo/office-worker-party-man.webp?a=1&b=1&s=612x612&w=0&k=20&c=dArU3clAPd0X345zNpknTNEaegvPPoQwscGKbTnlRiY="
+          alt="Gallery 4"
+        />
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact container">
+      <h2>Contact Us</h2>
+      <p>📍 123 Main Street, Bangkok</p>
+      <p>📞 081-234-5678</p>
+      <p>📱 Instagram: <a href="#">@beauty_tattoo_studio</a></p>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.123456789!2d100.501765!3d13.756331!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29ed0b0c12345%3A0xabcdef123456789!2sBeauty%20%26%20Tattoo%20Studio!5e0!3m2!1sen!2sth!4v1690000000000!5m2!1sen!2sth"
+          width="100%"
+          height="300"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+    </section>
+
+    <footer>© 2025 Beauty & Tattoo Studio</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
